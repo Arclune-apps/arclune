@@ -24,3 +24,16 @@ wallet. Arclune never holds your funds or your keys, and it has no contract of i
 creator deploys. The Launchpad token has a fixed supply and no owner, and anyone can check that a token is the real
 contract.
 
+## How Arclune works
+
+| Part | What it does |
+| :--- | :--- |
+| Markets | Live prices, charts and the official contract of every supported asset. A value that cannot be read shows as a dash, never as a guess |
+| Swap | A quote from the Uniswap v4 Quoter, the best of the direct route and the route through ETH, Permit2 approvals and a minimum received you set |
+| Pools | Uniswap v4 pools of the supported assets with TVL, volume and fees read from the chain, and concentrated liquidity positions |
+| Lend, Borrow and Vaults | Morpho Blue markets and Morpho vaults, with a borrow limit kept under the liquidation level |
+| Perps | Arcus order books, with a trading key that can place and cancel orders but cannot withdraw |
+| Launchpad | A 1,000,000,000 supply token deployed from the creator's wallet, which opens its own Uniswap v4 pool in the constructor |
+
+Arclune runs on Robinhood Chain mainnet (4663) and its development network (46630).
+
