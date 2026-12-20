@@ -37,3 +37,14 @@ contract.
 
 Arclune runs on Robinhood Chain mainnet (4663) and its development network (46630).
 
+## Repositories
+
+The app itself is not public. These repositories hold everything that you can read, run and check.
+
+| Repository | What it holds |
+| :--- | :--- |
+| [contracts](https://github.com/Arclune-apps/contracts) | The Launchpad token source, its artifacts and a script that rebuilds the bytecode |
+| [api](https://github.com/Arclune-apps/api) | The public read API: prices, quotes, candles, block and health |
+| [docs](https://github.com/Arclune-apps/docs) | How each part of Arclune works |
+| [interfaces](https://github.com/Arclune-apps/interfaces) | The ABI and the contract addresses on both networks, as JSON and typed constants |
+| [verify](https://github.com/Arclune-apps/verify) | Checks that an address is an Arclune token |
