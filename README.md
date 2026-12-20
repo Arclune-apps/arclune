@@ -7,7 +7,7 @@
 Swap tokenized assets, earn with liquidity pools and Morpho vaults, and launch tokens from your own wallet.
 
 <p>
-  <a href="https://arclune-app.vercel.app"><img src="https://img.shields.io/badge/Site-arclune--app.vercel.app-00e5ff?style=flat-square&labelColor=0d0e1a" alt="Site"></a>
+  <a href="https://arclune-apps.vercel.app"><img src="https://img.shields.io/badge/Site-arclune--app.vercel.app-00e5ff?style=flat-square&labelColor=0d0e1a" alt="Site"></a>
   <a href="https://robinhoodchain.blockscout.com"><img src="https://img.shields.io/badge/Robinhood_Chain-4663-00e5ff?style=flat-square&labelColor=0d0e1a" alt="Robinhood Chain 4663"></a>
   <a href="https://github.com/Arclune-apps/contracts#reproduce-the-build"><img src="https://img.shields.io/badge/bytecode-reproducible-00e5ff?style=flat-square&labelColor=0d0e1a&logo=ethereum&logoColor=white" alt="Reproducible bytecode"></a>
   <a href="https://github.com/Arclune-apps/api"><img src="https://img.shields.io/badge/API-public-00e5ff?style=flat-square&labelColor=0d0e1a" alt="Public API"></a>
